@@ -78,7 +78,7 @@ Previously, I worked as an Application Production Support Analyst at BNP Paribas
 
 - **Portfolio:** [Data Analyst Portfolio](https://data-analyst-portfolio-seven-theta.vercel.app/)
 - **GitHub:** [@vijayv1304](https://github.com/vijayv1304)
-- **LinkedIn:** (https://www.linkedin.com/in/vijay-v-7a3998227/)
+- **LinkedIn:** [VIJAY V](https://www.linkedin.com/in/vijay-v-7a3998227/)
 ---
 
 *Open to Data Analyst, Business Intelligence Analyst, and Power BI Analyst opportunities.*
